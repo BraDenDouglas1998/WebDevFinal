@@ -279,3 +279,129 @@ footer {
     color: #f0b849;
     font-weight: bold;
 }
+
+.course-management {
+    background-color: white;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.course-management h2 {
+    color: #142b4a;
+    margin-bottom: 20px;
+}
+
+.course-management form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.course-management label {
+    font-weight: bold;
+    color: #142b4a;
+}
+
+.course-management input,
+.course-management textarea {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.course-management textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.course-management input:focus,
+.course-management textarea:focus {
+    outline: none;
+    border-color: #377db5;
+}
+
+.course-management button {
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+}
+
+#course-message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Course List */
+
+.course-section {
+    margin-top: 45px;
+}
+
+.course-section h2 {
+    color: #142b4a;
+    margin-bottom: 25px;
+}
+
+#course-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.course-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #377db5;
+}
+
+.course-card h3 {
+    color: #142b4a;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.edit-button,
+.delete-button,
+.cancel-button {
+    padding: 10px 16px;
+    border-radius: 5px;
+    margin: 10px 8px 0 0;
+    font-weight: bold;
+}
+
+.edit-button {
+    background-color: #377db5;
+    color: white;
+}
+
+.edit-button:hover {
+    background-color: #285f8d;
+}
+
+.delete-button {
+    background-color: #c0392b;
+    color: white;
+}
+
+.delete-button:hover {
+    background-color: #962d22;
+}
+
+.cancel-button {
+    background-color: #dddddd;
+    color: #333333;
+}
+
+.cancel-button:hover {
+    background-color: #bbbbbb;
+}
