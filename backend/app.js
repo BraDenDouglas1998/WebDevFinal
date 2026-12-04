@@ -133,6 +133,7 @@ router.delete("/courses/:id", (req, res) => {
 });
 
 // Connect routes to the API
+app.use(express.static("../"));
 app.use("/api", router);
 
 // Start the server
