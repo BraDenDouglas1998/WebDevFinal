@@ -22,16 +22,79 @@
     </nav>
 
     <main class="page-container">
+
         <h1>Available Courses</h1>
 
         <p>
-            Browse available college courses and find classes
-            that match your academic interests.
+            Browse available college courses and explore different
+            academic subject areas.
         </p>
 
-        <div id="course-list">
-            <p>Courses will appear here.</p>
-        </div>
+        <section class="course-management">
+
+            <h2 id="form-heading">Add a New Course</h2>
+
+            <form id="course-form">
+
+                <input type="hidden" id="course-id">
+
+                <label for="course-name">Course Name</label>
+                <input
+                    type="text"
+                    id="course-name"
+                    required
+                    placeholder="Enter course name"
+                >
+
+                <label for="course-description">Description</label>
+                <textarea
+                    id="course-description"
+                    required
+                    placeholder="Describe the course"
+                ></textarea>
+
+                <label for="course-subject">Subject Area</label>
+                <input
+                    type="text"
+                    id="course-subject"
+                    required
+                    placeholder="Example: Computer Science"
+                >
+
+                <label for="course-credits">Number of Credits</label>
+                <input
+                    type="number"
+                    id="course-credits"
+                    min="1"
+                    step="1"
+                    required
+                    placeholder="Enter number of credits"
+                >
+
+                <button type="submit" class="btn btn-primary" id="save-course">
+                    Add Course
+                </button>
+
+                <button type="button" id="cancel-edit" class="cancel-button" hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+
+            <p id="course-message" role="status" aria-live="polite"></p>
+
+        </section>
+
+        <section class="course-section">
+
+            <h2>Course Index</h2>
+
+            <div id="course-list">
+                <p>Loading courses...</p>
+            </div>
+
+        </section>
+
     </main>
 
     <footer>
