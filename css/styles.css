@@ -405,3 +405,7 @@ footer {
 .cancel-button:hover {
     background-color: #bbbbbb;
 }
+
+[hidden] {
+    display: none !important;
+}
